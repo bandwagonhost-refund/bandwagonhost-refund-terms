@@ -1,0 +1,29 @@
+﻿编号,分类,规则,原文位置,我们的说明
+1,退款,只有新订单能退，下单不超过 30 天,服务条款 · Cancellations and Refunds · 退款条件第 1 项（搜 not a renewal）,续费产生的订单不能退；30 天从下单那天算
+2,退款,账户没有欠费，也没有违反服务条款,服务条款 · 同一节 · 退款条件第 2 项（搜 good standing）,有没付的账单，先付清再说
+3,退款,没有发起过拒付或付款争议,服务条款 · 同一节 · 退款条件第 3 项（搜 charged back）,以前有过、现在正在进行的都不行
+4,退款,IP 不在任何黑名单或封锁名单上，也没因为上黑名单被换过 IP,服务条款 · 同一节 · 退款条件第 4 项（搜 blocklist）,原文写的是“任何”名单；国内访问不了的 IP 没有单独说明
+5,退款,当月流量低于套餐流量的 10%,服务条款 · 同一节 · 退款条件第 5 项（搜 under 10%）,每月 2 TB 的套餐，用量要在约 200 GB 以内
+6,退款,退款次数不算过多,服务条款 · 同一节 · 退款条件第 6 项（搜 excessive or abusive）,同一账户和关联账户一起算
+7,退款,全额退回开户以来付过的钱，付费换 IP 的除外,服务条款 · 同一节 · 符合条件后第 1 项（搜 IP address changes）,退的是整个账户的钱，不是单台 VPS 的
+8,退款,立即终止账户下的全部服务,服务条款 · 同一节 · 符合条件后第 2 项（搜 terminate all services）,账户里有几台就停几台
+9,退款,立即删除全部数据、快照和备份，不能恢复,服务条款 · 同一节 · 符合条件后第 3 项（搜 irreversibly delete）,申请之前先把数据下载到自己电脑
+10,退款,原路退回,服务条款 · 同一节 · 倒数第 2 句（搜 original form of payment）,用什么付的，就退回到哪里
+11,退款,退款地址是 refund.php，系统替你提交申请,知识库第 4 篇 · Do you have money back guarantee?,先登录客户区；还没想好就不要打开这个地址
+12,退款,IP 上了黑名单不退款,服务条款 · Blacklists · 第 1 段（搜 will not issue a refund）,原文的理由：每台新 VPS 交付前都测过 IP
+13,退款,IP 在黑名单上时不能迁移机房，要离开所有黑名单满 7 天,服务条款 · Blacklists · 第 2 段（搜 7 consecutive days）,想靠迁移机房换 IP，也要等这 7 天
+14,退款,不要用拒付或 PayPal 争议要钱，否则名下所有服务暂停,服务条款 · Chargebacks and Paypal Disputes（搜 immediate suspension）,关联账户也可能一起暂停
+15,退款,处理争议的时间按每小时 40 美元收费，15 分钟一计,服务条款 · 同一节（搜 $40 per hour）,付清之前服务不恢复
+16,退款,搬瓦工可以无理由终止服务，并退还没用完的部分,服务条款 · Cancellations and Refunds · 第 1 段（搜 without cause）,这是搬瓦工主动终止的情况，和你申请退款无关
+17,退款,转让、买卖过的账户会被终止，不退款,服务条款 · Accounts 一节末尾（搜 without refund）,从别人手里买的账户不在退款范围里
+18,退款,SLA 补偿只抵以后的费用，不算退款,服务条款 · Limitation of Liability（搜 future services only）,补偿的时长和金额不能换成现金
+19,续费,随时可以取消；不付续费账单会自动取消，不会催收,知识库第 16 篇 · How do I cancel a service?,取消只是不再续费，不等于退款
+20,续费,从不自动扣款，不保存你的付款信息,知识库第 21 篇 · Automatic payments 一段,所有付款都要自己发起
+21,续费,续费日前 7 天出续费账单，账户有余额自动抵,知识库第 21 篇 · Renewal status explanation（搜 7 days before）,续费日写在客户区 Services 的 Next Renewal 一格
+22,续费,余额不够时有 7 天付款，超过 7 天服务暂停,知识库第 21 篇 · 同一段（搜 7 days of non-payment）,暂停以后多久删数据，原文没写
+23,续费,续费关掉（OFF）的，到续费日自动取消，不发账单和提醒,知识库第 21 篇 · 同一段（搜 set to OFF）,还要用的服务不要关
+24,续费,恢复续费：服务列表点 Restore，没有这个链接就提交工单,知识库第 21 篇 · How to restore service renewal,客户区弹窗另写了：有未付账单时可能恢复不了
+25,续费,不能提前续费，可以先给账户充值,知识库第 21 篇 · Can I renew service ahead of time?,充值的余额会自动付以后的续费账单
+26,续费,改付款周期：保存后生效，只影响以后的账单；已出账单要先付清,知识库第 22 篇 · How to change billing cycle?,在 Services 齿轮菜单的 Change billing cycle 里改
+27,客户区,充值的钱不退，只能用 PayPal 和信用卡充值,客户区 Billing 页 · Add funds to account 的说明,不充值也能续费，账单出来付掉就行
+28,客户区,下单用了循环折扣的优惠码，以后续费也按这个折扣,客户区升级确认页 Review your upgrade 的说明,实际续费金额以 Next Renewal 和续费账单为准
